@@ -325,6 +325,17 @@
       "current_model": "gemini-pro-latest",
       "deploy": "cd apps/kadou && pnpm pages:deploy（Pages の var。secret GEMINI_API_KEY は別）",
       "note": "営業許可証（写真/PDF）の構造化 OCR。response_schema で PermitOcr 固定。読めない項目は null。scope は推論しない（server/ocr.ts）"
+    },
+    {
+      "name": "キッチンカー 返信下書き生成 GAS",
+      "repo": "Jotamiura/kitchencar-inquiry-ai",
+      "local_path": "/e/workspace/projects/kitchencar-inquiry-ai",
+      "file": "gas/analyze.js",
+      "line": 12,
+      "pattern": "const GEMINI_MODEL = '{{MODEL}}';",
+      "current_model": "gemini-flash-latest",
+      "deploy": "cd gas && npx clasp push -f（miura@ の kitchencar-reply-assistant。のちに bot@ へ移す予定）",
+      "note": "問い合わせメールから回答IDとヒアリングの充足を判定するだけ（本文は書かせない）。thinkingLevel=low。スクリプトプロパティ GEMINI_MODEL で上書き可（コードの値より優先）。2026-10-15 pro→flash（pro は1件 85〜199 秒で6分の上限に当たった）"
     }
   ]
 }

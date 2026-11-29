@@ -88,11 +88,11 @@
     },
     {
       "name": "保険受付票リネーマー",
-      "repo": "local-only (gas-projects/hoken_uketukehyo)",
-      "local_path": "/c/Users/miura/Desktop/gas-projects/hoken_uketukehyo",
+      "repo": "Jotamiura/hoken_uketukehyo",
+      "local_path": null,
       "file": "code.gs",
-      "line": 69,
-      "pattern": "const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/{{MODEL}}:generateContent?key=${GEMINI_API_KEY}`;",
+      "line": 71,
+      "pattern": "const GEMINI_MODEL = '{{MODEL}}';",
       "current_model": "gemini-pro-latest",
       "deploy": "clasp push",
       "note": "2026-08-15 実査: レジストリは 3-flash-preview のままだったが実コードは既に gemini-pro-latest 化されていた(レジストリ陳腐化を修正)"

@@ -100,7 +100,7 @@
     {
       "name": "Hoken-QA",
       "repo": "Jotamiura/Hoken-QA",
-      "local_path": "/c/Users/miura/Desktop/Hoken-QA",
+      "local_path": "/e/workspace/projects/Hoken-QA",
       "file": "Hoken-QA/code.js",
       "line": 27,
       "pattern": "var GEMINI_MODEL = \"{{MODEL}}\";",
@@ -122,7 +122,7 @@
     {
       "name": "車両カタログBot（テスト）",
       "repo": "Jotamiura/vehicle-catalogue-chatbot",
-      "local_path": "/c/Users/miura/Desktop/vehicle-catalogue-chatbot",
+      "local_path": "/e/workspace/projects/vehicle-catalogue-chatbot",
       "file": "test_gemini.py",
       "line": 8,
       "pattern": "model = GenerativeModel(\"{{MODEL}}\")",
@@ -145,7 +145,7 @@
     {
       "name": "ICB向けtoyokumo試用Webチャット",
       "repo": "local-only (icb-toyokumo-trial)",
-      "local_path": "/c/Users/miura/Desktop/icb-toyokumo-trial",
+      "local_path": "/e/workspace/projects/icb-toyokumo-trial",
       "file": "web/lib/gemini-bridge.ts",
       "line": 11,
       "pattern": "const MODEL = process.env.GEMINI_MODEL || \"{{MODEL}}\";",
